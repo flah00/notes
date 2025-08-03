@@ -1,0 +1,113 @@
+= Lion
+
+include::toc.adoc[]
+
+== Mid/side
+
+take a stereo signal, apply fx in mono
+
+just invert right and side using an insert cable
+
+[cols="1,1,1,1,1,1,1"]
+|===
+| input | a | b | g | d | e | z
+
+| left  
+| p 
+| p 
+|   
+|   
+|   
+| 
+
+| right 
+| p 
+| ii
+|   
+|   
+|   
+|  
+
+| mid   
+|   
+|   
+|   
+|   
+| p 
+| p
+
+| side  
+|   
+|   
+|   
+|   
+| p 
+| ii
+
+| output 
+| mid 
+| side 
+| 
+| 
+| left 
+| right
+|===
+
+
+== Feedback insert
+
+insert delay, filter, vca
+
+[cols="1,1,1,1,1,1,1"]
+|===
+| input | a | b | g | d | e | z
+
+| signal
+| p
+|  
+|   
+|   
+|   
+| 
+
+| out a
+| i 
+| 
+|   
+|   
+|   
+| i
+
+| 
+|   
+|   
+|   
+|   
+| 
+| 
+
+| 
+|  
+|   
+|   
+|   
+| 
+| 
+
+| 
+|  
+|   
+|   
+|   
+| 
+| 
+
+| 
+| into i2
+| 
+| 
+| 
+| 
+| out
+|===
+

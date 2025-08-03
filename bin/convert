@@ -1,0 +1,6 @@
+#!/bin/bash
+cd $(dirname $0)/..
+for i in *.adoc; do
+  [[ $i = toc.adoc ]] && continue
+  asciidoc --backend=html5 $i
+done

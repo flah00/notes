@@ -1,0 +1,30 @@
+= 16n
+
+include::toc.adoc[]
+
+== spectre
+
+[cols="1,1,1,1"]
+|===
+| *Slider1 Dry Gain* -40 - 6, norm, c0
+| *Slider5 Voice3 Gain* -40 - 6, norm, c4
+| *Slider9 Delay Level* -40 - 6, c8
+| *Slider13 Reverb Time* 400 - 30,100, c12
+
+| *Slider2 Freeze Gain* -40 - 6, norm, c1
+| *Slider6 Voice4 Gain* -40 - 6, norm, c5
+| *Slider10 Delay Time* 1 - 2,730, c9
+| *Slider14 Reverb Size* 0 - 100, c13
+
+| *Slider3 Voice1 Gain* -40 - 6, norm, c2
+| *Slider7 Etherization* 0 - 127, norm, c6
+| *Slider11 Delay Feedback* 0 - 100, c10
+| *Slider15 Depth* 1 - 128, c14
+
+| *Slider4 Voice2 Gain* -40 - 6, norm, c3
+| *Slider8 Playback Rate* 0 - 100, norm, c7
+| *Slider12 Reverb Mix* 0 - 100, c11
+| *Slider16 Offset* 0 - 1,023, c15
+|===
+
+== dream
