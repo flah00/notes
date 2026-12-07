@@ -1,0 +1,1351 @@
+{
+  "version": 1,
+  "layout": [
+    {
+      "layoutId": 0,
+      "appId": 1,
+      "startChannel": 0,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Logarithmic"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            32
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Rose"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            48
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 1,
+      "appId": 1,
+      "startChannel": 1,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Logarithmic"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            33
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Rose"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            49
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 2,
+      "appId": 1,
+      "startChannel": 2,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Logarithmic"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            34
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Orange"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            50
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 3,
+      "appId": 1,
+      "startChannel": 3,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Logarithmic"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            35
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Orange"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            51
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 4,
+      "appId": 1,
+      "startChannel": 4,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Logarithmic"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            36
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Orange"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            52
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 5,
+      "appId": 1,
+      "startChannel": 5,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Logarithmic"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            37
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Orange"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            53
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 6,
+      "appId": 1,
+      "startChannel": 6,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            38
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Cyan"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            54
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 7,
+      "appId": 1,
+      "startChannel": 7,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            39
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Cyan"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            55
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 8,
+      "appId": 1,
+      "startChannel": 8,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            40
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Violet"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            56
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 9,
+      "appId": 1,
+      "startChannel": 9,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            41
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Violet"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            57
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 10,
+      "appId": 1,
+      "startChannel": 10,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            42
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Violet"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            58
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 11,
+      "appId": 1,
+      "startChannel": 11,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            43
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Pink"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            59
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 12,
+      "appId": 1,
+      "startChannel": 12,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            44
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Pink"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            60
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 13,
+      "appId": 1,
+      "startChannel": 13,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            45
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Pink"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            61
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 14,
+      "appId": 1,
+      "startChannel": 14,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            46
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Cyan"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            62
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "layoutId": 15,
+      "appId": 1,
+      "startChannel": 15,
+      "params": [
+        {
+          "tag": "Curve",
+          "value": {
+            "tag": "Linear"
+          }
+        },
+        {
+          "tag": "Range",
+          "value": {
+            "tag": "_0_10V"
+          }
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            47
+          ]
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "bool",
+          "value": false
+        },
+        {
+          "tag": "Color",
+          "value": {
+            "tag": "Cyan"
+          }
+        },
+        {
+          "tag": "bool",
+          "value": true
+        },
+        {
+          "tag": "Enum",
+          "value": 0
+        },
+        {
+          "tag": "MidiChannel",
+          "value": [
+            1
+          ]
+        },
+        {
+          "tag": "MidiCc",
+          "value": [
+            63
+          ]
+        },
+        {
+          "tag": "MidiNrpn",
+          "value": false
+        },
+        {
+          "tag": "MidiOut",
+          "value": [
+            [
+              true,
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {
+    "aux": [
+      {
+        "tag": "ClockOut",
+        "value": {
+          "tag": "_1"
+        }
+      },
+      {
+        "tag": "ResetOut"
+      },
+      {
+        "tag": "None"
+      }
+    ],
+    "clock": {
+      "clock_src": {
+        "tag": "Internal"
+      },
+      "ext_ppqn": 24,
+      "reset_src": {
+        "tag": "None"
+      },
+      "internal_bpm": 45,
+      "swing_amount": 0
+    },
+    "i2c_mode": {
+      "tag": "Leader"
+    },
+    "led_brightness": 150,
+    "midi": {
+      "outs": [
+        {
+          "send_clock": true,
+          "send_transport": true,
+          "mode": {
+            "tag": "Local"
+          }
+        },
+        {
+          "send_clock": true,
+          "send_transport": true,
+          "mode": {
+            "tag": "Local"
+          }
+        },
+        {
+          "send_clock": true,
+          "send_transport": true,
+          "mode": {
+            "tag": "Local"
+          }
+        }
+      ]
+    },
+    "quantizer": {
+      "key": {
+        "tag": "Chromatic"
+      },
+      "tonic": {
+        "tag": "C"
+      }
+    },
+    "takeover_mode": {
+      "tag": "Pickup"
+    },
+    "custom_voct_curves": [
+      {
+        "counts_per_oct": 0
+      },
+      {
+        "counts_per_oct": 0
+      },
+      {
+        "counts_per_oct": 0
+      },
+      {
+        "counts_per_oct": 0
+      }
+    ]
+  },
+  "description": ""
+}
